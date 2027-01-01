@@ -38,7 +38,7 @@ jobs:
     steps:
       - uses: actions/checkout@v7.0.1
 
-      - uses: astral-sh/setup-uv@v10.4.0
+      - uses: astral-sh/setup-uv@v10.4.2
 
       - name: Install Snowflake CLI
         run: uv tool install "snowflake-cli==${SNOWFLAKE_CLI_VERSION}"
