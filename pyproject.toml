@@ -7,13 +7,13 @@ license = "MIT"
 requires-python = ">=3.12,<3.13"
 dependencies = [
     "confluent-kafka==2.16.2",
-    "faker==40.63.0",
+    "faker==40.83.0",
     "jsonschema[format]==4.26.0",
-    "numpy==2.5.5",
+    "numpy==2.6.0",
     "pydantic==2.14.4",
-    "pyyaml==6.0.4",
-    "snowflake-connector-python==5.2.0",
-    "typer==0.29.2",
+    "pyyaml==6.0.5",
+    "snowflake-connector-python==5.4.0",
+    "typer==0.30.3",
 ]
 
 [project.scripts]
@@ -21,14 +21,14 @@ veloparc-gen = "veloparc_gen.cli:app"
 
 [dependency-groups]
 dev = [
-    "check-jsonschema==0.39.0",
-    "dbt-core==1.12.3",
-    "dbt-snowflake==1.12.5",
+    "check-jsonschema==0.40.0",
+    "dbt-core==1.12.8",
+    "dbt-snowflake==1.12.6",
     "detect-secrets==1.5.0",
     "pre-commit==4.7.0",
     "pytest==9.2.0",
     "pytest-cov==7.1.0",
-    "ruff==0.17.6",
+    "ruff==0.17.8",
 ]
 
 [build-system]
